@@ -6,7 +6,7 @@ const Navbar = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'quien', 'ayudarte', 'portafolio', 'capacitaciones', 'contacto'];
+      const sections = ['home', 'quien', 'ayudarte', 'portafolio', 'videos', 'capacitaciones', 'contacto'];
       let current = '';
       
       for (const section of sections) {
@@ -26,6 +26,7 @@ const Navbar = () => {
     { name: 'Quién soy', href: '#quien', id: 'quien' },
     { name: 'Servicios', href: '#ayudarte', id: 'ayudarte' },
     { name: 'Portafolio', href: '#portafolio', id: 'portafolio' },
+    { name: 'Videos', href: '#videos', id: 'videos' },
     { name: 'Capacitaciones', href: '#capacitaciones', id: 'capacitaciones' },
   ];
 
